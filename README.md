@@ -1,5 +1,6 @@
 # Remote Security Camera
 
+[![CI](https://github.com/EfeEr04/remote-security-camera/actions/workflows/ci.yml/badge.svg)](https://github.com/EfeEr04/remote-security-camera/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
